@@ -2,7 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <title>Samvelux</title>
 <meta name="claude:search" content="Company website for Samvelux, a studio building custom software, AI solutions and automation for healthcare, legal, banking and financial services, and e-commerce. Visitors read services and industries in a bold violet bento grid, see the delivery process, and send a project enquiry through a detailed form. Clean white layout with a geometric violet logomark and an illustrated product dashboard in the hero.">
 <meta name="description" content="Samvelux builds custom software, AI solutions and automation for Healthcare, Legal, BFSI and E-Commerce businesses.">
@@ -11,18 +16,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0e0c1c);
---ink:light-dark(#121019,#f1effa);
---soft:light-dark(#555268,#b0abc8);
---panel:light-dark(#f4f3f8,#18152d);
---line:light-dark(#e4e2ee,#2a2647);
---vio:#5b4cf0;--vio2:#4636d8;--vlt:light-dark(#e9e6ff,#241f4d);--vtx:light-dark(#4636d8,#c9c2ff);
+:root{color-scheme:light;
+--bg:#ffffff;
+--ink:#121019;
+--soft:#555268;
+--panel:#f4f3f8;
+--line:#e4e2ee;
+--vio:#5b4cf0;--vio2:#4636d8;--vlt:#e9e6ff;--vtx:#4636d8;
 --blue1:#0ea5ff;--blue2:#4f7bff;
---black:light-dark(#121019,#f1effa);--onblack:light-dark(#fff,#121019)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+--black:#121019;--onblack:#fff}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,button,label{-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
 h1{font-size:clamp(38px,6vw,68px);font-weight:700}
@@ -31,7 +36,7 @@ h3{font-size:22px;font-weight:600}
 p{margin:0 0 1em}
 a{color:inherit}
 svg{max-width:100%}
-.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(4vw,16px,env(safe-area-inset-left));padding-right:max(4vw,16px,env(safe-area-inset-right))}
 .wrap{max-width:1240px;margin:0 auto}
 .lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:60ch}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
@@ -46,8 +51,8 @@ svg{max-width:100%}
 .mark{width:34px;height:34px;flex:none}
 
 /* nav */
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .in{display:flex;align-items:center;gap:20px;min-height:68px;max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:20px;min-height:68px;max-width:1240px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left));padding-right:max(4vw,16px,env(safe-area-inset-right))}
 .logo{display:flex;align-items:center;gap:10px;font:700 22px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
 nav{display:flex;gap:2px}
 nav a{text-decoration:none;color:var(--soft);padding:10px 14px;border-radius:999px;font-size:15px;font-weight:500}
@@ -59,7 +64,11 @@ nav a:hover{color:var(--ink);background:var(--panel)}
  nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--bg);flex-direction:column;padding:8px max(4vw,16px) 16px;border-bottom:1px solid var(--line)}
  nav.open{display:flex}nav a{padding:12px}
  #menu{display:block}.navcta{display:none}
+ nav.open .mcta{display:flex;margin-top:8px;background:#121019;color:#fff;justify-content:center}
+ nav{max-height:calc(100vh - 68px);overflow-y:auto}
 }
+nav .mcta{display:none}
+@media(max-width:640px){.stage{padding:20px 0 0 16px}.stage svg{width:165%;max-width:none}.hint{text-align:left}}
 
 /* hero */
 .hero{text-align:center;padding-bottom:0}
@@ -149,7 +158,7 @@ label,legend{font-size:14px;font-weight:600;display:block}
 .req{color:var(--vtx)}
 input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
 textarea{min-height:140px;resize:vertical}
-input:focus,select:focus,textarea:focus{border-color:var(--vio);outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--vio) 18%,transparent)}
+input:focus,select:focus,textarea:focus{border-color:var(--vio);outline:none;box-shadow:0 0 0 4px rgba(91,76,240,.18)}
 fieldset{border:0;margin:0;padding:0;min-width:0}
 .chipset{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .chipset label{position:relative;font-weight:500}
@@ -201,6 +210,7 @@ footer a:hover{color:#fff}
    <a href="#process">Process</a>
    <a href="#why">Why us</a>
    <a href="#enquiry">Enquiry</a>
+   <a class="btn mcta" href="#enquiry">Schedule a call</a>
   </nav>
   <a class="btn blk navcta" href="#enquiry">Schedule a call</a>
  </div>
@@ -332,10 +342,10 @@ footer a:hover{color:#fff}
    <form id="f" novalidate>
     <div class="row">
      <div class="fld"><label for="fn">Full name <span class="req">*</span></label><input id="fn" name="name" autocomplete="name" required><p class="err" id="fn-e">Please enter your name.</p></div>
-     <div class="fld"><label for="fe">Work email <span class="req">*</span></label><input id="fe" name="email" type="email" autocomplete="email" required><p class="err" id="fe-e">Please enter a valid email.</p></div>
+     <div class="fld"><label for="fe">Work email <span class="req">*</span></label><input id="fe" name="email" type="email" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="email" required><p class="err" id="fe-e">Please enter a valid email.</p></div>
     </div>
     <div class="row">
-     <div class="fld"><label for="fp">Phone</label><input id="fp" name="phone" type="tel" autocomplete="tel"></div>
+     <div class="fld"><label for="fp">Phone</label><input id="fp" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
      <div class="fld"><label for="fc">Company</label><input id="fc" name="company" autocomplete="organization"></div>
     </div>
     <div class="row">
@@ -470,7 +480,7 @@ document.getElementById('whyl').innerHTML=why.map(w=>`<div><b>${w[0]}</b><p>${w[
 
 const m=document.getElementById('menu'),n=document.getElementById('nav');
 m.addEventListener('click',()=>{const o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)});
-n.addEventListener('click',e=>{if(e.target.tagName==='A'){n.classList.remove('open');m.setAttribute('aria-expanded','false')}});
+n.addEventListener('click',e=>{if(e.target.closest('a')){n.classList.remove('open');m.setAttribute('aria-expanded','false')}});
 document.getElementById('yr').textContent=new Date().getFullYear();
 
 const f=document.getElementById('f'),done=document.getElementById('done'),$=id=>document.getElementById(id);
