@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samvelux</title>
+<meta name="claude:search" content="Company website for Samvelux, a studio building custom software, AI solutions and automation for healthcare, legal, banking and financial services, and e-commerce. Visitors read services and industries in a bold violet bento grid, see the delivery process, and send a project enquiry through a detailed form. Clean white layout with a geometric violet logomark and an illustrated product dashboard in the hero.">
+<meta name="description" content="Samvelux builds custom software, AI solutions and automation for Healthcare, Legal, BFSI and E-Commerce businesses.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%235b4cf0'/%3E%3Cpath d='M28 9H17a6 6 0 0 0 0 12h6a6 6 0 0 1 0 12H12' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e0c1c);
+--ink:light-dark(#121019,#f1effa);
+--soft:light-dark(#555268,#b0abc8);
+--panel:light-dark(#f4f3f8,#18152d);
+--line:light-dark(#e4e2ee,#2a2647);
+--vio:#5b4cf0;--vio2:#4636d8;--vlt:light-dark(#e9e6ff,#241f4d);--vtx:light-dark(#4636d8,#c9c2ff);
+--blue1:#0ea5ff;--blue2:#4f7bff;
+--black:light-dark(#121019,#f1effa);--onblack:light-dark(#fff,#121019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(38px,6vw,68px);font-weight:700}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700}
+h3{font-size:22px;font-weight:600}
+p{margin:0 0 1em}
+a{color:inherit}
+svg{max-width:100%}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:60ch}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
+.head h2{margin:0;max-width:16ch}.head .lead{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.blk{background:var(--black);color:var(--onblack)}
+.btn.blk:hover{opacity:.85}
+.btn.vio{background:var(--vio);color:#fff}.btn.vio:hover{background:var(--vio2)}
+.btn.lt{background:transparent;color:var(--ink)}.btn.lt:hover{background:var(--panel)}
+.btn.wht{background:#fff;color:#121019}
+:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
+.mark{width:34px;height:34px;flex:none}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:20px;min-height:68px;max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:2px}
+nav a{text-decoration:none;color:var(--soft);padding:10px 14px;border-radius:999px;font-size:15px;font-weight:500}
+nav a:hover{color:var(--ink);background:var(--panel)}
+.navcta{min-height:42px;padding:0 20px;font-size:15px}
+#menu{display:none;background:none;border:0;color:var(--ink);width:44px;height:44px;cursor:pointer}
+#menu span{display:block;width:22px;height:2px;background:currentColor;margin:5px auto;border-radius:2px}
+@media(max-width:880px){
+ nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--bg);flex-direction:column;padding:8px max(4vw,16px) 16px;border-bottom:1px solid var(--line)}
+ nav.open{display:flex}nav a{padding:12px}
+ #menu{display:block}.navcta{display:none}
+}
+
+/* hero */
+.hero{text-align:center;padding-bottom:0}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--vlt);color:var(--vtx);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--vio)}
+.hero h1{max-width:15ch;margin-inline:auto}
+.hero h1 mark{background:var(--vio);color:#fff;padding:0 .14em;border-radius:.12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero .lead{margin:0 auto}
+.acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stage{margin-top:clamp(36px,5vw,64px);background:var(--vio);border-radius:28px 28px 0 0;padding:clamp(20px,4vw,48px) clamp(12px,4vw,48px) 0;overflow:hidden;position:relative}
+.stage::before{content:"";position:absolute;right:-10%;bottom:-40%;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#8a7dff 0,transparent 65%);opacity:.6}
+.stage svg{display:block;width:100%;height:auto;position:relative}
+.stage text{font-family:Inter,sans-serif}
+.hint{font-size:13px;color:var(--soft);margin:10px 0 0}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.tile{border-radius:24px;padding:clamp(22px,3vw,34px);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.tile p{opacity:.85;max-width:44ch}
+.tile ul{margin:auto 0 0;padding:16px 0 0;list-style:none;display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.tile li{border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500}
+.t-vio{background:var(--vio);color:#fff;grid-column:span 3;min-height:340px}
+.t-vio li{background:rgba(255,255,255,.16)}
+.t-dark{background:#121019;color:#fff;grid-column:span 3;outline:1px solid var(--line)}
+.t-dark li{background:rgba(255,255,255,.1)}
+.t-blue{background:linear-gradient(135deg,var(--blue1),var(--blue2));color:#fff;grid-column:span 2}
+.t-blue li{background:rgba(255,255,255,.2)}
+.t-light{background:var(--panel);grid-column:span 2}
+.t-light li{background:var(--bg);border:1px solid var(--line)}
+.t-light p{color:var(--soft);opacity:1}
+.tile .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin-bottom:22px;background:rgba(255,255,255,.16)}
+.t-light .ic{background:var(--vio)}
+.tile .ic svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bigmark{position:absolute;right:-30px;bottom:-40px;width:220px;opacity:.13;color:#fff;pointer-events:none}
+@media(max-width:960px){.t-vio,.t-dark{grid-column:span 6}.t-blue,.t-light{grid-column:span 3}}
+@media(max-width:640px){.t-blue,.t-light{grid-column:span 6}.t-vio{min-height:0}}
+
+/* industries */
+.ind{background:var(--panel)}
+.igrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.icard{background:var(--bg);border-radius:24px;padding:28px;border:1px solid var(--line);display:flex;flex-direction:column}
+.icard .sym{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;margin-bottom:20px}
+.icard .sym svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.icard p{color:var(--soft);font-size:15.5px}
+.icard ul{margin:auto 0 0;padding:16px 0 0;list-style:none;display:grid;gap:8px;border-top:1px solid var(--line)}
+.icard li{font-size:15px;padding-left:18px;position:relative}
+.icard li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--vio)}
+@media(max-width:1060px){.igrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.igrid{grid-template-columns:minmax(0,1fr)}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{border-top:3px solid var(--line);padding-top:22px}
+.step:first-child{border-color:var(--vio)}
+.step b{display:block;font:600 21px "Space Grotesk",sans-serif;margin-bottom:8px}
+.step b::before{counter-increment:s;content:"Step " counter(s);display:block;font:600 14px Inter,sans-serif;color:var(--vtx);margin-bottom:6px}
+.step p{color:var(--soft);font-size:15.5px;margin:0}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* why */
+.why{background:#121019;color:#fff}
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,80px);align-items:start}
+.why .lead{color:#bdb8d6}
+.why h2 span{color:#a79dff}
+.wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px}
+.wgrid b{display:block;font:600 19px "Space Grotesk",sans-serif;margin-bottom:6px}
+.wgrid p{color:#bdb8d6;margin:0;font-size:15.5px}
+@media(max-width:860px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.wgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* enquiry */
+.enq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.side{background:var(--vio);color:#fff;border-radius:24px;padding:clamp(24px,3vw,36px);position:sticky;top:96px;overflow:hidden}
+.side p{opacity:.92}
+.side ol{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:n;position:relative}
+.side li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start}
+.side li::before{counter-increment:n;content:counter(n);width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;font-weight:600;font-size:14px}
+.side .mail{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:15px;position:relative}
+.side .mail a{color:#fff;font-weight:600}
+@media(max-width:900px){.enq .wrap{grid-template-columns:minmax(0,1fr)}.side{position:relative;top:0}}
+form{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
+label,legend{font-size:14px;font-weight:600;display:block}
+.fld{display:grid;gap:7px;align-content:start}
+.req{color:var(--vtx)}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:140px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--vio);outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--vio) 18%,transparent)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.chipset{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chipset label{position:relative;font-weight:500}
+.chipset input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}
+.chipset span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);cursor:pointer;font-size:15px;background:var(--bg)}
+.chipset input:checked+span{background:var(--vio);border-color:var(--vio);color:#fff}
+.chipset input:focus-visible+span{outline:3px solid var(--vio);outline-offset:2px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px;color:var(--soft)}
+.consent input{width:20px;height:20px;min-height:0;padding:0;flex:none;margin-top:2px;accent-color:var(--vio)}
+.err{color:#e0335a;font-size:14px;font-weight:500;margin:0;display:none}
+.bad{border-color:#e0335a!important}
+#done{display:none;background:var(--panel);border-radius:24px;padding:clamp(24px,3vw,36px)}
+#done .ok{width:56px;height:56px;border-radius:50%;background:var(--vio);display:grid;place-items:center;margin-bottom:16px}
+#done pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px;font:14px/1.5 ui-monospace,Menlo,monospace;max-height:260px;overflow:auto}
+#done .acts{justify-content:flex-start}
+
+/* cta + footer */
+.cta{padding-top:0}
+.ctabox{background:linear-gradient(120deg,var(--vio),var(--blue2));color:#fff;border-radius:28px;padding:clamp(32px,5vw,64px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;position:relative;overflow:hidden}
+.ctabox h2{margin:0;max-width:18ch;position:relative}
+.ctabox .btn{position:relative}
+.ctabox .bigmark{right:4%;top:-30%;bottom:auto;width:260px}
+footer{background:#121019;color:#bdb8d6;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+footer .logo{color:#fff;margin-bottom:12px}
+footer b{color:#fff;display:block;margin-bottom:10px;font-weight:600}
+footer div>a:not(.logo){text-decoration:none;display:block;padding:4px 0}
+footer a:hover{color:#fff}
+.legal{border-top:1px solid #2a2647;margin-top:16px;padding-top:20px;font-size:14px;grid-column:1/-1}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap>div:first-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="sx" viewBox="0 0 40 40"><path d="M29 8.5H17a6.25 6.25 0 0 0 0 12.5h6a6.25 6.25 0 0 1 0 12.5H11" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="11" cy="8.5" r="2.6" fill="currentColor"/><circle cx="29" cy="33.5" r="2.6" fill="currentColor"/></symbol>
+</svg>
+
+<header>
+ <div class="in">
+  <a class="logo" href="#top" aria-label="Samvelux home">
+   <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#5b4cf0"/><use href="#sx" color="#fff" transform="translate(6 6) scale(.7)"/></svg>
+   Samvelux
+  </a>
+  <button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav id="nav">
+   <a href="#services">Services</a>
+   <a href="#industries">Industries</a>
+   <a href="#process">Process</a>
+   <a href="#why">Why us</a>
+   <a href="#enquiry">Enquiry</a>
+  </nav>
+  <a class="btn blk navcta" href="#enquiry">Schedule a call</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+ <div class="wrap">
+  <span class="pill"><i></i>AI · Automation · Custom software</span>
+  <h1>Where your business meets <mark>intelligent</mark> software</h1>
+  <p class="lead">Samvelux designs and builds custom software, AI solutions and automation for healthcare, legal, banking and financial services, and e‑commerce companies.</p>
+  <div class="acts">
+   <a class="btn blk" href="#enquiry">Schedule a call</a>
+   <a class="btn lt" href="#services">Explore services →</a>
+  </div>
+
+  <div class="stage" aria-hidden="true">
+   <svg viewBox="0 0 1100 470">
+    <rect x="70" y="20" width="960" height="470" rx="18" fill="#fff"/>
+    <rect x="70" y="20" width="960" height="46" rx="18" fill="#f1f0f7"/>
+    <rect x="70" y="50" width="960" height="16" fill="#f1f0f7"/>
+    <circle cx="100" cy="43" r="6" fill="#ff6159"/><circle cx="120" cy="43" r="6" fill="#ffbd2e"/><circle cx="140" cy="43" r="6" fill="#28c840"/>
+    <rect x="380" y="32" width="340" height="22" rx="11" fill="#fff"/>
+    <text x="550" y="48" text-anchor="middle" font-size="13" fill="#6b6880">app.yourcompany.com</text>
+    <rect x="70" y="66" width="190" height="424" fill="#faf9fe"/>
+    <rect x="94" y="88" width="28" height="28" rx="8" fill="#5b4cf0"/>
+    <use href="#sx" x="98" y="92" width="20" height="20" color="#fff"/>
+    <text x="132" y="107" font-size="15" font-weight="700" fill="#121019">Workspace</text>
+    <g font-size="14" fill="#555268">
+     <rect x="88" y="138" width="156" height="34" rx="8" fill="#e9e6ff"/>
+     <text x="104" y="160" fill="#4636d8" font-weight="600">Overview</text>
+     <text x="104" y="200">Documents</text>
+     <text x="104" y="236">Automations</text>
+     <text x="104" y="272">AI assistant</text>
+     <text x="104" y="308">Reports</text>
+    </g>
+    <text x="290" y="110" font-size="22" font-weight="700" fill="#121019">Good morning</text>
+    <text x="290" y="134" font-size="14" fill="#6b6880">Automated workflows running across your teams</text>
+    <rect x="290" y="156" width="220" height="96" rx="14" fill="#5b4cf0"/>
+    <text x="310" y="186" font-size="13" fill="#e2deff">Documents processed</text>
+    <text x="310" y="228" font-size="30" font-weight="700" fill="#fff">1,284</text>
+    <rect x="526" y="156" width="220" height="96" rx="14" fill="#f4f3f8"/>
+    <text x="546" y="186" font-size="13" fill="#6b6880">Tasks automated</text>
+    <text x="546" y="228" font-size="30" font-weight="700" fill="#121019">312</text>
+    <rect x="762" y="156" width="240" height="96" rx="14" fill="#121019"/>
+    <text x="782" y="186" font-size="13" fill="#bdb8d6">Pending reviews</text>
+    <text x="782" y="228" font-size="30" font-weight="700" fill="#fff">18</text>
+    <rect x="290" y="270" width="456" height="200" rx="14" fill="#fff" stroke="#e4e2ee"/>
+    <text x="310" y="298" font-size="14" font-weight="600" fill="#121019">Weekly throughput</text>
+    <g fill="#e9e6ff">
+     <rect x="316" y="370" width="34" height="80" rx="6"/><rect x="370" y="350" width="34" height="100" rx="6"/><rect x="424" y="360" width="34" height="90" rx="6"/>
+     <rect x="478" y="330" width="34" height="120" rx="6"/><rect x="532" y="340" width="34" height="110" rx="6"/><rect x="586" y="318" width="34" height="132" rx="6"/>
+    </g>
+    <rect x="640" y="306" width="34" height="144" rx="6" fill="#5b4cf0"/>
+    <rect x="762" y="270" width="240" height="200" rx="14" fill="#f4f3f8"/>
+    <text x="782" y="298" font-size="14" font-weight="600" fill="#121019">AI assistant</text>
+    <rect x="782" y="312" width="196" height="44" rx="12" fill="#fff"/>
+    <text x="796" y="339" font-size="13" fill="#555268">Summarise this contract</text>
+    <rect x="782" y="366" width="196" height="64" rx="12" fill="#5b4cf0"/>
+    <text x="796" y="390" font-size="13" fill="#fff">3 key clauses found.</text>
+    <text x="796" y="412" font-size="13" fill="#e2deff">Renewal date flagged.</text>
+    <rect x="0" y="330" width="230" height="74" rx="16" fill="#fff" stroke="#e4e2ee"/>
+    <circle cx="34" cy="367" r="16" fill="#28c840"/>
+    <path d="M26 367l6 6 10-11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="362" font-size="14" font-weight="600" fill="#121019">Claim approved</text>
+    <text x="60" y="382" font-size="12.5" fill="#6b6880">Auto-checked by workflow</text>
+   </svg>
+  </div>
+  <p class="hint">Illustration of a sample client dashboard.</p>
+ </div>
+</section>
+
+<section class="band" id="services" style="padding-top:clamp(40px,6vw,80px)">
+ <div class="wrap">
+  <div class="head">
+   <h2>Everything you need to build smarter</h2>
+   <p class="lead">One partner from idea to production. We learn how your business really works, then build software that fits it.</p>
+  </div>
+  <div class="bento" id="svc"></div>
+ </div>
+</section>
+
+<section class="band ind" id="industries">
+ <div class="wrap">
+  <div class="head">
+   <h2>Built for regulated, data‑heavy industries</h2>
+   <p class="lead">We focus on four domains, so we already understand their language, their data and their compliance needs.</p>
+  </div>
+  <div class="igrid" id="inds"></div>
+ </div>
+</section>
+
+<section class="band" id="process">
+ <div class="wrap">
+  <div class="head">
+   <h2>How we work</h2>
+   <p class="lead">Short cycles and working software early, so you can see progress every week.</p>
+  </div>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band why" id="why">
+ <div class="wrap">
+  <div>
+   <h2>Why <span>Samvelux</span></h2>
+   <p class="lead">Our name ends in <em>lux</em>, Latin for light. We bring clarity to messy processes and make complex systems simple to use.</p>
+   <a class="btn wht" href="#enquiry" style="margin-top:12px">Start a project</a>
+  </div>
+  <div class="wgrid" id="whyl"></div>
+ </div>
+</section>
+
+<section class="band enq" id="enquiry">
+ <div class="wrap">
+  <aside class="side">
+   <h2>Tell us about your project</h2>
+   <p>Share a few details and we’ll get back to you within one business day.</p>
+   <ol>
+    <li><span>We review your enquiry.</span></li>
+    <li><span>We set up a free 30‑minute discovery call.</span></li>
+    <li><span>You receive a proposal with scope, timeline and cost.</span></li>
+   </ol>
+   <p class="mail">Prefer email? Write to <a href="mailto:hello@samvelux.com">hello@samvelux.com</a></p>
+   <svg class="bigmark" viewBox="0 0 40 40" aria-hidden="true"><use href="#sx"/></svg>
+  </aside>
+
+  <div>
+   <form id="f" novalidate>
+    <div class="row">
+     <div class="fld"><label for="fn">Full name <span class="req">*</span></label><input id="fn" name="name" autocomplete="name" required><p class="err" id="fn-e">Please enter your name.</p></div>
+     <div class="fld"><label for="fe">Work email <span class="req">*</span></label><input id="fe" name="email" type="email" autocomplete="email" required><p class="err" id="fe-e">Please enter a valid email.</p></div>
+    </div>
+    <div class="row">
+     <div class="fld"><label for="fp">Phone</label><input id="fp" name="phone" type="tel" autocomplete="tel"></div>
+     <div class="fld"><label for="fc">Company</label><input id="fc" name="company" autocomplete="organization"></div>
+    </div>
+    <div class="row">
+     <div class="fld"><label for="fi">Industry <span class="req">*</span></label>
+      <select id="fi" name="industry" required>
+       <option value="">Select your industry</option><option>Healthcare</option><option>Legal</option><option>BFSI (Banking, Financial Services, Insurance)</option><option>E‑Commerce</option><option>Other</option>
+      </select><p class="err" id="fi-e">Please choose an industry.</p></div>
+     <div class="fld"><label for="fs">Company size</label>
+      <select id="fs" name="size"><option value="">Select</option><option>1–10</option><option>11–50</option><option>51–200</option><option>201–1000</option><option>1000+</option></select></div>
+    </div>
+    <fieldset>
+     <legend>What do you need? <span class="req">*</span></legend>
+     <div class="chipset" id="needs">
+      <label><input type="checkbox" name="services" value="AI solution"><span>AI solution</span></label>
+      <label><input type="checkbox" name="services" value="Automation"><span>Automation</span></label>
+      <label><input type="checkbox" name="services" value="Custom software"><span>Custom software</span></label>
+      <label><input type="checkbox" name="services" value="Mobile app"><span>Mobile app</span></label>
+      <label><input type="checkbox" name="services" value="System integration"><span>System integration</span></label>
+      <label><input type="checkbox" name="services" value="Not sure yet"><span>Not sure yet</span></label>
+     </div>
+     <p class="err" id="needs-e">Please pick at least one.</p>
+    </fieldset>
+    <div class="row">
+     <div class="fld"><label for="fb">Estimated budget</label>
+      <select id="fb" name="budget"><option value="">Select</option><option>Under ₹5 lakh / $6k</option><option>₹5–20 lakh / $6k–25k</option><option>₹20–50 lakh / $25k–60k</option><option>Above ₹50 lakh / $60k</option><option>Not decided</option></select></div>
+     <div class="fld"><label for="ft">Timeline</label>
+      <select id="ft" name="timeline"><option value="">Select</option><option>As soon as possible</option><option>Within 1–3 months</option><option>Within 3–6 months</option><option>Just exploring</option></select></div>
+    </div>
+    <div class="fld"><label for="fm">Project details <span class="req">*</span></label><textarea id="fm" name="message" placeholder="What problem are you solving, who will use it, and which systems does it need to work with?" required></textarea><p class="err" id="fm-e">Please describe your project briefly.</p></div>
+    <div class="row">
+     <div class="fld"><label for="fh">How did you hear about us?</label><input id="fh" name="source"></div>
+     <div class="fld"><label for="fx">Preferred contact</label>
+      <select id="fx" name="contact_pref"><option>Email</option><option>Phone call</option><option>WhatsApp</option><option>Video call</option></select></div>
+    </div>
+    <label class="consent"><input type="checkbox" id="fk" name="consent"><span>I agree that Samvelux may contact me about this enquiry and store my details for that purpose. <span class="req">*</span></span></label>
+    <p class="err" id="fk-e">Please confirm so we can reply to you.</p>
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+    <div><button class="btn vio" type="submit" id="go">Send enquiry</button></div>
+   </form>
+
+   <div id="done" role="status" aria-live="polite">
+    <div class="ok"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div>
+    <h3 id="done-h">Thanks, your enquiry is ready</h3>
+    <p id="done-p" style="color:var(--soft)"></p>
+    <pre id="sum"></pre>
+    <div class="acts">
+     <a class="btn vio" id="mailbtn" href="mailto:hello@samvelux.com">Open in email app</a>
+     <button class="btn lt" type="button" id="copy">Copy details</button>
+     <button class="btn lt" type="button" id="again">New enquiry</button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band cta">
+ <div class="wrap">
+  <div class="ctabox">
+   <h2>Have a process that should run itself?</h2>
+   <a class="btn wht" href="#enquiry">Schedule a call</a>
+   <svg class="bigmark" viewBox="0 0 40 40" aria-hidden="true"><use href="#sx"/></svg>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="band" style="padding-block:56px 28px">
+  <div class="wrap">
+   <div>
+    <a class="logo" href="#top"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#5b4cf0"/><use href="#sx" color="#fff" transform="translate(6 6) scale(.7)"/></svg>Samvelux</a>
+    <p>Custom software, AI solutions and automation for Healthcare, Legal, BFSI and E‑Commerce.</p>
+   </div>
+   <div><b>Services</b><a href="#services">AI solutions</a><a href="#services">Automation</a><a href="#services">Custom software</a></div>
+   <div><b>Industries</b><a href="#industries">Healthcare</a><a href="#industries">Legal</a><a href="#industries">BFSI</a><a href="#industries">E‑Commerce</a></div>
+   <div><b>Contact</b><a href="#enquiry">Send an enquiry</a><a href="mailto:hello@samvelux.com">hello@samvelux.com</a></div>
+   <div class="legal">© <span id="yr">2026</span> Samvelux. All rights reserved.</div>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+/* Set this to a form service endpoint (e.g. a Formspree or Web3Forms URL) once the site is hosted.
+   While empty, the form falls back to opening the visitor's email app. */
+const FORM_ENDPOINT='';
+const TO='hello@samvelux.com';
+
+const ic={
+ ai:'<path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/>',
+ auto:'<path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/>',
+ code:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/>',
+ plug:'<path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/>',
+ shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+ heart:'<path d="M3 12h4l2-5 4 10 2-5h6"/>',
+ scale:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',
+ bank:'<path d="M3 10l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 21h18"/>',
+ cart:'<path d="M3 4h2l2.4 11h11L21 7H6.2"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/>'
+};
+const svc=[
+ {c:'t-vio',i:'ai',t:'AI solutions',d:'Practical AI built on your own data and plugged into the tools your team already uses.',l:['AI assistants and chatbots','Document understanding','Search over your knowledge base','Forecasting and risk scoring'],m:1},
+ {c:'t-dark',i:'auto',t:'Automation',d:'Remove repetitive manual work and connect systems that don’t talk to each other.',l:['Workflow and approvals','Automated reporting','Data pipelines','RPA for legacy screens']},
+ {c:'t-blue',i:'code',t:'Custom software',d:'Web and mobile applications designed around your processes.',l:['Web apps and portals','Internal tools','Mobile apps']},
+ {c:'t-light',i:'plug',t:'Integration and modernisation',d:'Bring old systems up to date without stopping the business.',l:['APIs','Cloud migration','Legacy rewrites']},
+ {c:'t-light',i:'shield',t:'Security by design',d:'Access control, encryption and audit trails from day one, ready for your compliance reviews.',l:['Role‑based access','Audit logs','Data privacy']}
+];
+document.getElementById('svc').innerHTML=svc.map(s=>`<article class="tile ${s.c}"><div class="ic"><svg viewBox="0 0 24 24">${ic[s.i]}</svg></div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul>${s.m?'<svg class="bigmark" viewBox="0 0 40 40" aria-hidden="true"><use href="#sx"/></svg>':''}</article>`).join('');
+
+const inds=[
+ {c:'#5b4cf0',i:'heart',t:'Healthcare',d:'Clinics, hospitals, labs and health‑tech, built with patient privacy in mind.',l:['Patient portals and booking','Lab and clinical data integration','Claims and billing automation','AI for medical documents']},
+ {c:'#121019',i:'scale',t:'Legal',d:'Less paperwork for law firms and in‑house legal teams.',l:['Case and matter management','AI contract review','Document assembly and e‑sign','Client intake and time tracking']},
+ {c:'#2f8bff',i:'bank',t:'BFSI',d:'Secure, auditable systems for banks, NBFCs, insurers and fintechs.',l:['Loan origination and KYC','Fraud and risk monitoring','Insurance claims automation','Regulatory reporting']},
+ {c:'#8a3ffc',i:'cart',t:'E‑Commerce',d:'Stores and back‑office systems that scale with your sales.',l:['Custom storefronts','Order and inventory automation','Recommendations and search','Support chatbots']}
+];
+document.getElementById('inds').innerHTML=inds.map(s=>`<article class="icard"><div class="sym" style="background:${s.c}"><svg viewBox="0 0 24 24">${ic[s.i]}</svg></div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const steps=[
+ ['Discover','We learn your goals, users and constraints, and agree what success looks like.'],
+ ['Design','We map the workflow, design the screens and choose the architecture.'],
+ ['Build','We develop in short sprints with a working demo every week or two.'],
+ ['Launch and support','We deploy, train your team and keep improving after go‑live.']
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><b>${s[0]}</b><p>${s[1]}</p></div>`).join('');
+
+const why=[
+ ['Domain focus','Four industries, deep knowledge of each one’s data and rules.'],
+ ['You own the code','Everything we build for you is yours, with full documentation.'],
+ ['Security first','Privacy and compliance are designed in, not bolted on.'],
+ ['Direct access','You talk to the people building your software, with no layers between.']
+];
+document.getElementById('whyl').innerHTML=why.map(w=>`<div><b>${w[0]}</b><p>${w[1]}</p></div>`).join('');
+
+const m=document.getElementById('menu'),n=document.getElementById('nav');
+m.addEventListener('click',()=>{const o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)});
+n.addEventListener('click',e=>{if(e.target.tagName==='A'){n.classList.remove('open');m.setAttribute('aria-expanded','false')}});
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const f=document.getElementById('f'),done=document.getElementById('done'),$=id=>document.getElementById(id);
+const v=id=>$(id).value.trim();
+const show=(id,bad)=>{$(id+'-e').style.display=bad?'block':'none';const el=$(id);if(el.tagName!=='DIV')el.classList.toggle('bad',bad);return bad};
+let text='';
+f.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const needs=[...f.querySelectorAll('input[name=services]:checked')].map(x=>x.value);
+ const ids=['fn','fe','fi','needs','fm','fk'];
+ const bad=[
+  show('fn',!v('fn')),
+  show('fe',!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('fe'))),
+  show('fi',!v('fi')),
+  show('needs',!needs.length),
+  show('fm',v('fm').length<10),
+  show('fk',!$('fk').checked)
+ ];
+ const first=ids[bad.indexOf(true)];
+ if(first){(first==='needs'?f.querySelector('#needs input'):$(first)).focus();return}
+ const data={Name:v('fn'),Email:v('fe'),Phone:v('fp'),Company:v('fc'),Industry:v('fi'),'Company size':v('fs'),Needs:needs.join(', '),Budget:v('fb'),Timeline:v('ft'),'Preferred contact':v('fx'),'Heard about us':v('fh'),Details:v('fm')};
+ text=Object.entries(data).filter(([k,x])=>x).map(([k,x])=>k==='Details'?`\n${x}`:`${k}: ${x}`).join('\n');
+ const subj='Project enquiry from '+data.Name+(data.Company?' ('+data.Company+')':'');
+ $('mailbtn').href='mailto:'+TO+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(text);
+ $('sum').textContent=text;
+ let sent=false;
+ if(FORM_ENDPOINT){
+  $('go').disabled=true;$('go').textContent='Sending…';
+  try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});sent=r.ok}catch(err){sent=false}
+  $('go').disabled=false;$('go').textContent='Send enquiry';
+ }
+ $('done-h').textContent=sent?'Thanks, we’ve received your enquiry':'Thanks, your enquiry is ready to send';
+ $('done-p').textContent=sent?'We’ll reply within one business day. Here is a copy of what you sent.':'Press “Open in email app” to send it, or copy the details and email them to '+TO+'.';
+ $('mailbtn').style.display=sent?'none':'';
+ f.style.display='none';done.style.display='block';done.scrollIntoView({block:'start'});
+});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text);$('copy').textContent='Copied'}catch(err){$('copy').textContent='Select the text above to copy'}});
+$('again').addEventListener('click',()=>{f.reset();done.style.display='none';f.style.display='grid';$('copy').textContent='Copy details';$('fn').focus()});
+}
+</script>
+</body>
+</html>
